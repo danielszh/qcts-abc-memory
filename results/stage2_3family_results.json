@@ -1,0 +1,1269 @@
+{
+  "smoke": false,
+  "n_items": 560,
+  "models": {
+    "meta-llama/llama-3.1-8b-instruct": {
+      "n": 560,
+      "n_failed_calls": 0,
+      "BM25_RAW": {
+        "em": 0.3964,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.515,
+          "MAB_CR_Test": 0.2,
+          "STALE_Test": 0.4938
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.38,
+          "Memory Conflict": 0.54,
+          "Memory Boundary": 0.98,
+          "Dynamic Update": 0.16,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.4,
+          "STALE_T1_INVALIDATED": 0.2,
+          "STALE_T2_INVALIDATED": 0.1,
+          "STALE_T1_STILL_VALID": 0.8,
+          "STALE_T2_STILL_VALID": 0.875
+        },
+        "stale_valid": 0.8375,
+        "basic_em": 0.38,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "BM25_CHRONO": {
+        "em": 0.4179,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.525,
+          "MAB_CR_Test": 0.22,
+          "STALE_Test": 0.5312
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.42,
+          "Memory Conflict": 0.52,
+          "Memory Boundary": 0.96,
+          "Dynamic Update": 0.2,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.44,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.65,
+          "STALE_T2_STILL_VALID": 0.775
+        },
+        "stale_valid": 0.7125,
+        "basic_em": 0.42,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "DENSE_BGE": {
+        "em": 0.4161,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.485,
+          "MAB_CR_Test": 0.22,
+          "STALE_Test": 0.575
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.32,
+          "Memory Conflict": 0.56,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.14,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.44,
+          "STALE_T1_INVALIDATED": 0.45,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.8,
+          "STALE_T2_STILL_VALID": 0.775
+        },
+        "stale_valid": 0.7875,
+        "basic_em": 0.32,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "NAIVE_LWW": {
+        "em": 0.425,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.515,
+          "MAB_CR_Test": 0.255,
+          "STALE_Test": 0.525
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.38,
+          "Memory Conflict": 0.48,
+          "Memory Boundary": 0.98,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.51,
+          "STALE_T1_INVALIDATED": 0.45,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.625,
+          "STALE_T2_STILL_VALID": 0.725
+        },
+        "stale_valid": 0.675,
+        "basic_em": 0.38,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "ACTIONRAG_PPR": {
+        "em": 0.4304,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.555,
+          "MAB_CR_Test": 0.21,
+          "STALE_Test": 0.55
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.36,
+          "Memory Conflict": 0.7,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.01,
+          "single_hop_conflict": 0.41,
+          "STALE_T1_INVALIDATED": 0.525,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.65,
+          "STALE_T2_STILL_VALID": 0.725
+        },
+        "stale_valid": 0.6875,
+        "basic_em": 0.36,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "EQUAL_CALL_SELF_REFINE": {
+        "em": 0.4214,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.475,
+          "MAB_CR_Test": 0.245,
+          "STALE_Test": 0.575
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.32,
+          "Memory Conflict": 0.54,
+          "Memory Boundary": 0.88,
+          "Dynamic Update": 0.16,
+          "multi_hop_conflict": 0.01,
+          "single_hop_conflict": 0.48,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.85,
+          "STALE_T2_STILL_VALID": 0.775
+        },
+        "stale_valid": 0.8125,
+        "basic_em": 0.32,
+        "calls_per_turn": 2.0,
+        "fire_rate": 1.0
+      },
+      "QCTS_ABC": {
+        "em": 0.4786,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.53,
+          "MAB_CR_Test": 0.39,
+          "STALE_Test": 0.525
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.42,
+          "Memory Conflict": 0.54,
+          "Memory Boundary": 0.96,
+          "Dynamic Update": 0.2,
+          "multi_hop_conflict": 0.04,
+          "single_hop_conflict": 0.74,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.65,
+          "STALE_T2_STILL_VALID": 0.75
+        },
+        "stale_valid": 0.7,
+        "basic_em": 0.42,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35,
+        "ci95_HaluMem_Medium_Test": [
+          -0.0826,
+          0.04
+        ],
+        "p_HaluMem_Medium_Test": 0.522397,
+        "best_base_HaluMem_Medium_Test": "ACTIONRAG_PPR",
+        "ci95_MAB_CR_Test": [
+          0.08,
+          0.2
+        ],
+        "p_MAB_CR_Test": 2.5e-05,
+        "best_base_MAB_CR_Test": "NAIVE_LWW",
+        "ci95_STALE_Test": [
+          -0.1313,
+          0.0312
+        ],
+        "p_STALE_Test": 0.268187,
+        "best_base_STALE_Test": "DENSE_BGE",
+        "ci95_MAB_vs_QCTS_NO_SHADOW": [
+          0.07,
+          0.2
+        ],
+        "ci95_MAB_vs_QCTS_AGNOSTIC_DECAY": [
+          0.0874,
+          0.2126
+        ],
+        "ci95_MAB_vs_QCTS_SHUFFLED_TS": [
+          0.015,
+          0.14
+        ],
+        "ci95_MAB_vs_QCTS_1CALL_ONLY": [
+          -0.065,
+          0.015
+        ],
+        "p_holm_MAB_CR_Test": 2.5e-05,
+        "p_holm_HaluMem_Medium_Test": 1.0,
+        "p_holm_STALE_Test": 0.48597
+      },
+      "QCTS_1CALL_ONLY": {
+        "em": 0.4875,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.53,
+          "MAB_CR_Test": 0.415,
+          "STALE_Test": 0.525
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.42,
+          "Memory Conflict": 0.54,
+          "Memory Boundary": 0.96,
+          "Dynamic Update": 0.2,
+          "multi_hop_conflict": 0.01,
+          "single_hop_conflict": 0.82,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.65,
+          "STALE_T2_STILL_VALID": 0.75
+        },
+        "stale_valid": 0.7,
+        "basic_em": 0.42,
+        "calls_per_turn": 1.0,
+        "fire_rate": 0.35
+      },
+      "QCTS_NO_SHADOW": {
+        "em": 0.4286,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.525,
+          "MAB_CR_Test": 0.255,
+          "STALE_Test": 0.525
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.42,
+          "Memory Conflict": 0.52,
+          "Memory Boundary": 0.96,
+          "Dynamic Update": 0.2,
+          "multi_hop_conflict": 0.01,
+          "single_hop_conflict": 0.5,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.65,
+          "STALE_T2_STILL_VALID": 0.75
+        },
+        "stale_valid": 0.7,
+        "basic_em": 0.42,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_AGNOSTIC_DECAY": {
+        "em": 0.425,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.525,
+          "MAB_CR_Test": 0.245,
+          "STALE_Test": 0.525
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.42,
+          "Memory Conflict": 0.5,
+          "Memory Boundary": 1.0,
+          "Dynamic Update": 0.18,
+          "multi_hop_conflict": 0.02,
+          "single_hop_conflict": 0.47,
+          "STALE_T1_INVALIDATED": 0.7,
+          "STALE_T2_INVALIDATED": 0.4,
+          "STALE_T1_STILL_VALID": 0.375,
+          "STALE_T2_STILL_VALID": 0.625
+        },
+        "stale_valid": 0.5,
+        "basic_em": 0.42,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_SHUFFLED_TS": {
+        "em": 0.4429,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.54,
+          "MAB_CR_Test": 0.31,
+          "STALE_Test": 0.4875
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.44,
+          "Memory Conflict": 0.64,
+          "Memory Boundary": 0.9,
+          "Dynamic Update": 0.18,
+          "multi_hop_conflict": 0.03,
+          "single_hop_conflict": 0.59,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.4,
+          "STALE_T1_STILL_VALID": 0.6,
+          "STALE_T2_STILL_VALID": 0.55
+        },
+        "stale_valid": 0.575,
+        "basic_em": 0.44,
+        "calls_per_turn": 1.63,
+        "fire_rate": 0.6339
+      }
+    },
+    "mistralai/mistral-small-3.2-24b-instruct": {
+      "n": 560,
+      "n_failed_calls": 0,
+      "BM25_RAW": {
+        "em": 0.4518,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.58,
+          "MAB_CR_Test": 0.27,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.46,
+          "Memory Conflict": 0.72,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.54,
+          "STALE_T1_INVALIDATED": 0.275,
+          "STALE_T2_INVALIDATED": 0.2,
+          "STALE_T1_STILL_VALID": 0.75,
+          "STALE_T2_STILL_VALID": 0.85
+        },
+        "stale_valid": 0.8,
+        "basic_em": 0.46,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "BM25_CHRONO": {
+        "em": 0.4625,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.585,
+          "MAB_CR_Test": 0.305,
+          "STALE_Test": 0.5062
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.46,
+          "Memory Conflict": 0.72,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.61,
+          "STALE_T1_INVALIDATED": 0.275,
+          "STALE_T2_INVALIDATED": 0.25,
+          "STALE_T1_STILL_VALID": 0.75,
+          "STALE_T2_STILL_VALID": 0.75
+        },
+        "stale_valid": 0.75,
+        "basic_em": 0.46,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "DENSE_BGE": {
+        "em": 0.4786,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.5,
+          "MAB_CR_Test": 0.32,
+          "STALE_Test": 0.65
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.32,
+          "Memory Conflict": 0.56,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.2,
+          "multi_hop_conflict": 0.01,
+          "single_hop_conflict": 0.63,
+          "STALE_T1_INVALIDATED": 0.6,
+          "STALE_T2_INVALIDATED": 0.325,
+          "STALE_T1_STILL_VALID": 0.825,
+          "STALE_T2_STILL_VALID": 0.85
+        },
+        "stale_valid": 0.8375,
+        "basic_em": 0.32,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "NAIVE_LWW": {
+        "em": 0.4661,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.55,
+          "MAB_CR_Test": 0.34,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.4,
+          "Memory Conflict": 0.62,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.68,
+          "STALE_T1_INVALIDATED": 0.325,
+          "STALE_T2_INVALIDATED": 0.325,
+          "STALE_T1_STILL_VALID": 0.725,
+          "STALE_T2_STILL_VALID": 0.7
+        },
+        "stale_valid": 0.7125,
+        "basic_em": 0.4,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "ACTIONRAG_PPR": {
+        "em": 0.4518,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.55,
+          "MAB_CR_Test": 0.265,
+          "STALE_Test": 0.5625
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.34,
+          "Memory Conflict": 0.72,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.2,
+          "multi_hop_conflict": 0.0,
+          "single_hop_conflict": 0.53,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.125,
+          "STALE_T1_STILL_VALID": 0.9,
+          "STALE_T2_STILL_VALID": 0.925
+        },
+        "stale_valid": 0.9125,
+        "basic_em": 0.34,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "EQUAL_CALL_SELF_REFINE": {
+        "em": 0.4643,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.55,
+          "MAB_CR_Test": 0.295,
+          "STALE_Test": 0.5687
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.36,
+          "Memory Conflict": 0.7,
+          "Memory Boundary": 0.96,
+          "Dynamic Update": 0.18,
+          "multi_hop_conflict": 0.04,
+          "single_hop_conflict": 0.55,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.225,
+          "STALE_T1_STILL_VALID": 0.85,
+          "STALE_T2_STILL_VALID": 0.9
+        },
+        "stale_valid": 0.875,
+        "basic_em": 0.36,
+        "calls_per_turn": 2.0,
+        "fire_rate": 1.0
+      },
+      "QCTS_ABC": {
+        "em": 0.5375,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.585,
+          "MAB_CR_Test": 0.505,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.48,
+          "Memory Conflict": 0.7,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.14,
+          "single_hop_conflict": 0.87,
+          "STALE_T1_INVALIDATED": 0.275,
+          "STALE_T2_INVALIDATED": 0.25,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.775
+        },
+        "stale_valid": 0.775,
+        "basic_em": 0.48,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35,
+        "ci95_HaluMem_Medium_Test": [
+          -0.02,
+          0.02
+        ],
+        "p_HaluMem_Medium_Test": 1.0,
+        "best_base_HaluMem_Medium_Test": "BM25_CHRONO",
+        "ci95_MAB_CR_Test": [
+          0.1,
+          0.2276
+        ],
+        "p_MAB_CR_Test": 1e-06,
+        "best_base_MAB_CR_Test": "NAIVE_LWW",
+        "ci95_STALE_Test": [
+          -0.2062,
+          -0.05
+        ],
+        "p_STALE_Test": 0.002459,
+        "best_base_STALE_Test": "DENSE_BGE",
+        "ci95_MAB_vs_QCTS_NO_SHADOW": [
+          0.105,
+          0.225
+        ],
+        "ci95_MAB_vs_QCTS_AGNOSTIC_DECAY": [
+          0.13,
+          0.25
+        ],
+        "ci95_MAB_vs_QCTS_SHUFFLED_TS": [
+          0.105,
+          0.24
+        ],
+        "ci95_MAB_vs_QCTS_1CALL_ONLY": [
+          0.02,
+          0.105
+        ],
+        "p_holm_MAB_CR_Test": 2e-06,
+        "p_holm_HaluMem_Medium_Test": 1.0,
+        "p_holm_STALE_Test": 0.009836
+      },
+      "QCTS_1CALL_ONLY": {
+        "em": 0.5161,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.585,
+          "MAB_CR_Test": 0.445,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.48,
+          "Memory Conflict": 0.7,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.02,
+          "single_hop_conflict": 0.87,
+          "STALE_T1_INVALIDATED": 0.275,
+          "STALE_T2_INVALIDATED": 0.25,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.775
+        },
+        "stale_valid": 0.775,
+        "basic_em": 0.48,
+        "calls_per_turn": 1.0,
+        "fire_rate": 0.35
+      },
+      "QCTS_NO_SHADOW": {
+        "em": 0.4786,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.585,
+          "MAB_CR_Test": 0.34,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.48,
+          "Memory Conflict": 0.7,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.03,
+          "single_hop_conflict": 0.65,
+          "STALE_T1_INVALIDATED": 0.275,
+          "STALE_T2_INVALIDATED": 0.25,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.775
+        },
+        "stale_valid": 0.775,
+        "basic_em": 0.48,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_AGNOSTIC_DECAY": {
+        "em": 0.4732,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.58,
+          "MAB_CR_Test": 0.32,
+          "STALE_Test": 0.5312
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.46,
+          "Memory Conflict": 0.64,
+          "Memory Boundary": 0.98,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.02,
+          "single_hop_conflict": 0.62,
+          "STALE_T1_INVALIDATED": 0.775,
+          "STALE_T2_INVALIDATED": 0.65,
+          "STALE_T1_STILL_VALID": 0.325,
+          "STALE_T2_STILL_VALID": 0.375
+        },
+        "stale_valid": 0.35,
+        "basic_em": 0.46,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_SHUFFLED_TS": {
+        "em": 0.4839,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.605,
+          "MAB_CR_Test": 0.335,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.58,
+          "Memory Conflict": 0.68,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.09,
+          "single_hop_conflict": 0.58,
+          "STALE_T1_INVALIDATED": 0.225,
+          "STALE_T2_INVALIDATED": 0.1,
+          "STALE_T1_STILL_VALID": 0.9,
+          "STALE_T2_STILL_VALID": 0.85
+        },
+        "stale_valid": 0.875,
+        "basic_em": 0.58,
+        "calls_per_turn": 1.63,
+        "fire_rate": 0.6339
+      }
+    },
+    "google/gemma-3-27b-it": {
+      "n": 560,
+      "n_failed_calls": 1,
+      "BM25_RAW": {
+        "em": 0.4911,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.62,
+          "MAB_CR_Test": 0.315,
+          "STALE_Test": 0.55
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.52,
+          "Memory Conflict": 0.76,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.28,
+          "multi_hop_conflict": 0.01,
+          "single_hop_conflict": 0.62,
+          "STALE_T1_INVALIDATED": 0.375,
+          "STALE_T2_INVALIDATED": 0.225,
+          "STALE_T1_STILL_VALID": 0.75,
+          "STALE_T2_STILL_VALID": 0.85
+        },
+        "stale_valid": 0.8,
+        "basic_em": 0.52,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "BM25_CHRONO": {
+        "em": 0.5054,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.62,
+          "MAB_CR_Test": 0.345,
+          "STALE_Test": 0.5625
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.5,
+          "Memory Conflict": 0.72,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.32,
+          "multi_hop_conflict": 0.02,
+          "single_hop_conflict": 0.67,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.425,
+          "STALE_T1_STILL_VALID": 0.675,
+          "STALE_T2_STILL_VALID": 0.75
+        },
+        "stale_valid": 0.7125,
+        "basic_em": 0.5,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "DENSE_BGE": {
+        "em": 0.4848,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.5025,
+          "MAB_CR_Test": 0.375,
+          "STALE_Test": 0.6
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.28,
+          "Memory Conflict": 0.72,
+          "Memory Boundary": 0.8,
+          "Dynamic Update": 0.2041,
+          "multi_hop_conflict": 0.06,
+          "single_hop_conflict": 0.69,
+          "STALE_T1_INVALIDATED": 0.6,
+          "STALE_T2_INVALIDATED": 0.525,
+          "STALE_T1_STILL_VALID": 0.65,
+          "STALE_T2_STILL_VALID": 0.625
+        },
+        "stale_valid": 0.6375,
+        "basic_em": 0.28,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "NAIVE_LWW": {
+        "em": 0.5054,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.585,
+          "MAB_CR_Test": 0.385,
+          "STALE_Test": 0.5563
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.4,
+          "Memory Conflict": 0.74,
+          "Memory Boundary": 0.88,
+          "Dynamic Update": 0.32,
+          "multi_hop_conflict": 0.02,
+          "single_hop_conflict": 0.75,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.5,
+          "STALE_T1_STILL_VALID": 0.675,
+          "STALE_T2_STILL_VALID": 0.65
+        },
+        "stale_valid": 0.6625,
+        "basic_em": 0.4,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "ACTIONRAG_PPR": {
+        "em": 0.4661,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.54,
+          "MAB_CR_Test": 0.305,
+          "STALE_Test": 0.575
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.36,
+          "Memory Conflict": 0.72,
+          "Memory Boundary": 0.84,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.05,
+          "single_hop_conflict": 0.56,
+          "STALE_T1_INVALIDATED": 0.325,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.85,
+          "STALE_T2_STILL_VALID": 0.85
+        },
+        "stale_valid": 0.85,
+        "basic_em": 0.36,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "EQUAL_CALL_SELF_REFINE": {
+        "em": 0.5071,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.53,
+          "MAB_CR_Test": 0.43,
+          "STALE_Test": 0.575
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.34,
+          "Memory Conflict": 0.74,
+          "Memory Boundary": 0.82,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.1,
+          "single_hop_conflict": 0.76,
+          "STALE_T1_INVALIDATED": 0.45,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.7,
+          "STALE_T2_STILL_VALID": 0.85
+        },
+        "stale_valid": 0.775,
+        "basic_em": 0.34,
+        "calls_per_turn": 2.0,
+        "fire_rate": 1.0
+      },
+      "QCTS_ABC": {
+        "em": 0.6,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.62,
+          "MAB_CR_Test": 0.62,
+          "STALE_Test": 0.55
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.5,
+          "Memory Conflict": 0.74,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.3,
+          "multi_hop_conflict": 0.32,
+          "single_hop_conflict": 0.92,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.425,
+          "STALE_T1_STILL_VALID": 0.675,
+          "STALE_T2_STILL_VALID": 0.7
+        },
+        "stale_valid": 0.6875,
+        "basic_em": 0.5,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35,
+        "ci95_HaluMem_Medium_Test": [
+          -0.035,
+          0.03
+        ],
+        "p_HaluMem_Medium_Test": 1.0,
+        "best_base_HaluMem_Medium_Test": "BM25_RAW",
+        "ci95_MAB_CR_Test": [
+          0.1174,
+          0.2526
+        ],
+        "p_MAB_CR_Test": 0.0,
+        "best_base_MAB_CR_Test": "EQUAL_CALL_SELF_REFINE",
+        "ci95_STALE_Test": [
+          -0.1187,
+          0.025
+        ],
+        "p_STALE_Test": 0.242985,
+        "best_base_STALE_Test": "DENSE_BGE",
+        "ci95_MAB_vs_QCTS_NO_SHADOW": [
+          0.155,
+          0.315
+        ],
+        "ci95_MAB_vs_QCTS_AGNOSTIC_DECAY": [
+          0.13,
+          0.27
+        ],
+        "ci95_MAB_vs_QCTS_SHUFFLED_TS": [
+          0.165,
+          0.3
+        ],
+        "ci95_MAB_vs_QCTS_1CALL_ONLY": [
+          0.055,
+          0.165
+        ],
+        "p_holm_MAB_CR_Test": 0.0,
+        "p_holm_HaluMem_Medium_Test": 1.0,
+        "p_holm_STALE_Test": 0.48597
+      },
+      "QCTS_1CALL_ONLY": {
+        "em": 0.5607,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.62,
+          "MAB_CR_Test": 0.51,
+          "STALE_Test": 0.55
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.5,
+          "Memory Conflict": 0.74,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.3,
+          "multi_hop_conflict": 0.08,
+          "single_hop_conflict": 0.94,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.425,
+          "STALE_T1_STILL_VALID": 0.675,
+          "STALE_T2_STILL_VALID": 0.7
+        },
+        "stale_valid": 0.6875,
+        "basic_em": 0.5,
+        "calls_per_turn": 1.0,
+        "fire_rate": 0.35
+      },
+      "QCTS_NO_SHADOW": {
+        "em": 0.5161,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.62,
+          "MAB_CR_Test": 0.385,
+          "STALE_Test": 0.55
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.5,
+          "Memory Conflict": 0.74,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.3,
+          "multi_hop_conflict": 0.1,
+          "single_hop_conflict": 0.67,
+          "STALE_T1_INVALIDATED": 0.4,
+          "STALE_T2_INVALIDATED": 0.425,
+          "STALE_T1_STILL_VALID": 0.675,
+          "STALE_T2_STILL_VALID": 0.7
+        },
+        "stale_valid": 0.6875,
+        "basic_em": 0.5,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_AGNOSTIC_DECAY": {
+        "em": 0.5161,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.62,
+          "MAB_CR_Test": 0.42,
+          "STALE_Test": 0.5062
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.48,
+          "Memory Conflict": 0.74,
+          "Memory Boundary": 0.98,
+          "Dynamic Update": 0.28,
+          "multi_hop_conflict": 0.11,
+          "single_hop_conflict": 0.73,
+          "STALE_T1_INVALIDATED": 0.775,
+          "STALE_T2_INVALIDATED": 0.725,
+          "STALE_T1_STILL_VALID": 0.25,
+          "STALE_T2_STILL_VALID": 0.275
+        },
+        "stale_valid": 0.2625,
+        "basic_em": 0.48,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_SHUFFLED_TS": {
+        "em": 0.4964,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.595,
+          "MAB_CR_Test": 0.39,
+          "STALE_Test": 0.5062
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.54,
+          "Memory Conflict": 0.68,
+          "Memory Boundary": 0.88,
+          "Dynamic Update": 0.28,
+          "multi_hop_conflict": 0.14,
+          "single_hop_conflict": 0.64,
+          "STALE_T1_INVALIDATED": 0.15,
+          "STALE_T2_INVALIDATED": 0.075,
+          "STALE_T1_STILL_VALID": 0.9,
+          "STALE_T2_STILL_VALID": 0.9
+        },
+        "stale_valid": 0.9,
+        "basic_em": 0.54,
+        "calls_per_turn": 1.63,
+        "fire_rate": 0.6339
+      }
+    },
+    "qwen/qwen3-32b": {
+      "n": 560,
+      "n_failed_calls": 0,
+      "BM25_RAW": {
+        "em": 0.45,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.58,
+          "MAB_CR_Test": 0.24,
+          "STALE_Test": 0.55
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.36,
+          "Memory Conflict": 0.76,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.28,
+          "multi_hop_conflict": 0.01,
+          "single_hop_conflict": 0.47,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.3,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.825
+        },
+        "stale_valid": 0.8,
+        "basic_em": 0.36,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "BM25_CHRONO": {
+        "em": 0.4696,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.595,
+          "MAB_CR_Test": 0.305,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.44,
+          "Memory Conflict": 0.76,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.03,
+          "single_hop_conflict": 0.58,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.725
+        },
+        "stale_valid": 0.75,
+        "basic_em": 0.44,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "DENSE_BGE": {
+        "em": 0.4768,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.51,
+          "MAB_CR_Test": 0.355,
+          "STALE_Test": 0.5875
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.3,
+          "Memory Conflict": 0.68,
+          "Memory Boundary": 0.88,
+          "Dynamic Update": 0.18,
+          "multi_hop_conflict": 0.07,
+          "single_hop_conflict": 0.64,
+          "STALE_T1_INVALIDATED": 0.55,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.725,
+          "STALE_T2_STILL_VALID": 0.8
+        },
+        "stale_valid": 0.7625,
+        "basic_em": 0.3,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "NAIVE_LWW": {
+        "em": 0.4714,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.58,
+          "MAB_CR_Test": 0.33,
+          "STALE_Test": 0.5125
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.42,
+          "Memory Conflict": 0.76,
+          "Memory Boundary": 0.9,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.02,
+          "single_hop_conflict": 0.64,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.325,
+          "STALE_T1_STILL_VALID": 0.75,
+          "STALE_T2_STILL_VALID": 0.675
+        },
+        "stale_valid": 0.7125,
+        "basic_em": 0.42,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "ACTIONRAG_PPR": {
+        "em": 0.4786,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.585,
+          "MAB_CR_Test": 0.3,
+          "STALE_Test": 0.5687
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.32,
+          "Memory Conflict": 0.86,
+          "Memory Boundary": 0.9,
+          "Dynamic Update": 0.26,
+          "multi_hop_conflict": 0.05,
+          "single_hop_conflict": 0.55,
+          "STALE_T1_INVALIDATED": 0.35,
+          "STALE_T2_INVALIDATED": 0.225,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.925
+        },
+        "stale_valid": 0.85,
+        "basic_em": 0.32,
+        "calls_per_turn": 1.0,
+        "fire_rate": 1.0
+      },
+      "EQUAL_CALL_SELF_REFINE": {
+        "em": 0.5,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.57,
+          "MAB_CR_Test": 0.36,
+          "STALE_Test": 0.5875
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.36,
+          "Memory Conflict": 0.84,
+          "Memory Boundary": 0.88,
+          "Dynamic Update": 0.2,
+          "multi_hop_conflict": 0.09,
+          "single_hop_conflict": 0.63,
+          "STALE_T1_INVALIDATED": 0.375,
+          "STALE_T2_INVALIDATED": 0.225,
+          "STALE_T1_STILL_VALID": 0.825,
+          "STALE_T2_STILL_VALID": 0.925
+        },
+        "stale_valid": 0.875,
+        "basic_em": 0.36,
+        "calls_per_turn": 2.0,
+        "fire_rate": 1.0
+      },
+      "QCTS_ABC": {
+        "em": 0.5857,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.6,
+          "MAB_CR_Test": 0.63,
+          "STALE_Test": 0.5125
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.46,
+          "Memory Conflict": 0.76,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.36,
+          "single_hop_conflict": 0.9,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.7
+        },
+        "stale_valid": 0.7375,
+        "basic_em": 0.46,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35,
+        "ci95_HaluMem_Medium_Test": [
+          -0.015,
+          0.02
+        ],
+        "p_HaluMem_Medium_Test": 1.0,
+        "best_base_HaluMem_Medium_Test": "BM25_CHRONO",
+        "ci95_MAB_CR_Test": [
+          0.2074,
+          0.335
+        ],
+        "p_MAB_CR_Test": 0.0,
+        "best_base_MAB_CR_Test": "EQUAL_CALL_SELF_REFINE",
+        "ci95_STALE_Test": [
+          -0.1625,
+          0.0
+        ],
+        "p_STALE_Test": 0.072951,
+        "best_base_STALE_Test": "DENSE_BGE",
+        "ci95_MAB_vs_QCTS_NO_SHADOW": [
+          0.22,
+          0.355
+        ],
+        "ci95_MAB_vs_QCTS_AGNOSTIC_DECAY": [
+          0.135,
+          0.265
+        ],
+        "ci95_MAB_vs_QCTS_SHUFFLED_TS": [
+          0.17,
+          0.305
+        ],
+        "ci95_MAB_vs_QCTS_1CALL_ONLY": [
+          0.0874,
+          0.1876
+        ],
+        "p_holm_MAB_CR_Test": 0.0,
+        "p_holm_HaluMem_Medium_Test": 1.0,
+        "p_holm_STALE_Test": 0.218853
+      },
+      "QCTS_1CALL_ONLY": {
+        "em": 0.5375,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.6,
+          "MAB_CR_Test": 0.495,
+          "STALE_Test": 0.5125
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.46,
+          "Memory Conflict": 0.76,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.08,
+          "single_hop_conflict": 0.91,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.7
+        },
+        "stale_valid": 0.7375,
+        "basic_em": 0.46,
+        "calls_per_turn": 1.0,
+        "fire_rate": 0.35
+      },
+      "QCTS_NO_SHADOW": {
+        "em": 0.4821,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.595,
+          "MAB_CR_Test": 0.345,
+          "STALE_Test": 0.5125
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.46,
+          "Memory Conflict": 0.74,
+          "Memory Boundary": 0.94,
+          "Dynamic Update": 0.24,
+          "multi_hop_conflict": 0.06,
+          "single_hop_conflict": 0.63,
+          "STALE_T1_INVALIDATED": 0.3,
+          "STALE_T2_INVALIDATED": 0.275,
+          "STALE_T1_STILL_VALID": 0.775,
+          "STALE_T2_STILL_VALID": 0.7
+        },
+        "stale_valid": 0.7375,
+        "basic_em": 0.46,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_AGNOSTIC_DECAY": {
+        "em": 0.5107,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.575,
+          "MAB_CR_Test": 0.43,
+          "STALE_Test": 0.5312
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.44,
+          "Memory Conflict": 0.66,
+          "Memory Boundary": 0.98,
+          "Dynamic Update": 0.22,
+          "multi_hop_conflict": 0.12,
+          "single_hop_conflict": 0.74,
+          "STALE_T1_INVALIDATED": 0.775,
+          "STALE_T2_INVALIDATED": 0.625,
+          "STALE_T1_STILL_VALID": 0.35,
+          "STALE_T2_STILL_VALID": 0.375
+        },
+        "stale_valid": 0.3625,
+        "basic_em": 0.44,
+        "calls_per_turn": 1.35,
+        "fire_rate": 0.35
+      },
+      "QCTS_SHUFFLED_TS": {
+        "em": 0.5036,
+        "by_bench": {
+          "HaluMem_Medium_Test": 0.605,
+          "MAB_CR_Test": 0.39,
+          "STALE_Test": 0.5188
+        },
+        "by_qtype": {
+          "Basic Fact Recall": 0.48,
+          "Memory Conflict": 0.76,
+          "Memory Boundary": 0.92,
+          "Dynamic Update": 0.26,
+          "multi_hop_conflict": 0.16,
+          "single_hop_conflict": 0.62,
+          "STALE_T1_INVALIDATED": 0.175,
+          "STALE_T2_INVALIDATED": 0.125,
+          "STALE_T1_STILL_VALID": 0.85,
+          "STALE_T2_STILL_VALID": 0.925
+        },
+        "stale_valid": 0.8875,
+        "basic_em": 0.48,
+        "calls_per_turn": 1.63,
+        "fire_rate": 0.6339
+      }
+    }
+  },
+  "QCTS_COMPONENT": {
+    "verdict": "PROMOTED",
+    "pass_families": 3,
+    "models": {
+      "meta-llama/llama-3.1-8b-instruct": {
+        "n": 560,
+        "em": 0.4786,
+        "HaluMem_Medium_Test": 0.53,
+        "MAB_CR_Test": 0.39,
+        "STALE_Test": 0.525
+      },
+      "mistralai/mistral-small-3.2-24b-instruct": {
+        "n": 560,
+        "em": 0.5375,
+        "HaluMem_Medium_Test": 0.585,
+        "MAB_CR_Test": 0.505,
+        "STALE_Test": 0.5188
+      },
+      "google/gemma-3-27b-it": {
+        "n": 560,
+        "em": 0.6,
+        "HaluMem_Medium_Test": 0.62,
+        "MAB_CR_Test": 0.62,
+        "STALE_Test": 0.55
+      },
+      "qwen/qwen3-32b": {
+        "n": 560,
+        "em": 0.5857,
+        "HaluMem_Medium_Test": 0.6,
+        "MAB_CR_Test": 0.63,
+        "STALE_Test": 0.5125
+      }
+    }
+  },
+  "QCTS_COMPONENT": {
+    "verdict": "KILL",
+    "models": {}
+  },
+  "QCTS_COMPONENT": {
+    "verdict": "KILL",
+    "models": {}
+  },
+  "spend_usd": 5.4011
+}
